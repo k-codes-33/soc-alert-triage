@@ -1,0 +1,8 @@
+# Optional Render Blueprint. The dashboard's manual "New > Web Service > Docker" flow also works.
+services:
+  - type: web
+    name: soc-alert-triage
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true

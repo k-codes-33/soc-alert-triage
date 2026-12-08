@@ -1,0 +1,8 @@
+{
+  "alert-1": "benign",
+  "alert-2": "benign",
+  "alert-3": "ssh_patator",
+  "alert-4": "bot",
+  "alert-5": "dos_slowloris",
+  "alert-6": "benign"
+}

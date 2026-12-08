@@ -1,0 +1,112 @@
+{
+  "alerts": [
+    {
+      "alert_id": "alert-1",
+      "features": {
+        "destination_port": 21.0,
+        "flow_duration": 163724.046,
+        "total_fwd_packets": 14.0,
+        "total_backward_packets": 9.0,
+        "fwd_packet_length_mean": 274.559,
+        "bwd_packet_length_mean": 86.588,
+        "flow_bytes_s": 2989.441,
+        "flow_packets_s": 174.465,
+        "flow_iat_mean": 863.904,
+        "syn_flag_count": 0.0,
+        "ack_flag_count": 1.0,
+        "init_win_bytes_forward": 65535.0,
+        "packet_length_variance": 86.369
+      }
+    },
+    {
+      "alert_id": "alert-2",
+      "features": {
+        "destination_port": 22.0,
+        "flow_duration": 69167.949,
+        "total_fwd_packets": 12.0,
+        "total_backward_packets": 8.0,
+        "fwd_packet_length_mean": 319.798,
+        "bwd_packet_length_mean": 20.386,
+        "flow_bytes_s": 614.41,
+        "flow_packets_s": 98.497,
+        "flow_iat_mean": 783571.939,
+        "syn_flag_count": 0.0,
+        "ack_flag_count": 1.0,
+        "init_win_bytes_forward": 229.0,
+        "packet_length_variance": 28.138
+      }
+    },
+    {
+      "alert_id": "alert-3",
+      "features": {
+        "destination_port": 443.0,
+        "flow_duration": 11863.82,
+        "total_fwd_packets": 53.0,
+        "total_backward_packets": 10.0,
+        "fwd_packet_length_mean": 723.583,
+        "bwd_packet_length_mean": 430.334,
+        "flow_bytes_s": 8421.294,
+        "flow_packets_s": 102.878,
+        "flow_iat_mean": 176762.119,
+        "syn_flag_count": 1.0,
+        "ack_flag_count": 1.0,
+        "init_win_bytes_forward": -1.0,
+        "packet_length_variance": 26891.49
+      }
+    },
+    {
+      "alert_id": "alert-4",
+      "features": {
+        "destination_port": 443.0,
+        "flow_duration": 19191.445,
+        "total_fwd_packets": 9.0,
+        "total_backward_packets": 7.0,
+        "fwd_packet_length_mean": 17.751,
+        "bwd_packet_length_mean": 95.752,
+        "flow_bytes_s": 130.716,
+        "flow_packets_s": 34.585,
+        "flow_iat_mean": 60085.848,
+        "syn_flag_count": 0.0,
+        "ack_flag_count": 1.0,
+        "init_win_bytes_forward": 8192.0,
+        "packet_length_variance": 29485.285
+      }
+    },
+    {
+      "alert_id": "alert-5",
+      "features": {
+        "destination_port": 22.0,
+        "flow_duration": 10453.971,
+        "total_fwd_packets": 11.0,
+        "total_backward_packets": 8.0,
+        "fwd_packet_length_mean": 429.389,
+        "bwd_packet_length_mean": 137.349,
+        "flow_bytes_s": 1287.501,
+        "flow_packets_s": 13.46,
+        "flow_iat_mean": 2611.298,
+        "syn_flag_count": 1.0,
+        "ack_flag_count": 1.0,
+        "init_win_bytes_forward": 65535.0,
+        "packet_length_variance": 4538.148
+      }
+    },
+    {
+      "alert_id": "alert-6",
+      "features": {
+        "destination_port": 123.0,
+        "flow_duration": 63345.918,
+        "total_fwd_packets": 9.0,
+        "total_backward_packets": 7.0,
+        "fwd_packet_length_mean": 155.757,
+        "bwd_packet_length_mean": 135.923,
+        "flow_bytes_s": 6895.278,
+        "flow_packets_s": 12.048,
+        "flow_iat_mean": 35372.018,
+        "syn_flag_count": 1.0,
+        "ack_flag_count": 1.0,
+        "init_win_bytes_forward": 8192.0,
+        "packet_length_variance": 825.165
+      }
+    }
+  ]
+}

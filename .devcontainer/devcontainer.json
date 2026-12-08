@@ -1,0 +1,6 @@
+{
+  "name": "soc-alert-triage",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install -r requirements.txt && make train-synth",
+  "forwardPorts": [8000]
+}

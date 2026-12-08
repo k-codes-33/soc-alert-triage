@@ -1,0 +1,7 @@
+services:
+  triage:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      - SOC_USE_LLM=${SOC_USE_LLM:-0}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}

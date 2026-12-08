@@ -1,0 +1,188 @@
+{
+  "data_source": "cic",
+  "target_recall": 0.95,
+  "selected_model": "hgb",
+  "attack_prevalence": 0.049996649338962446,
+  "n_rows": 208914,
+  "dropped_features": [
+    "destination_port"
+  ],
+  "duplicates_removed": 411989,
+  "attack_sampling": "balanced",
+  "results": {
+    "logreg": {
+      "pr_auc": 0.31751843872416424,
+      "roc_auc": 0.867907991829212,
+      "recall_at_1pct_fpr": 0.20296792723791288,
+      "n_test": 41783,
+      "n_attacks_test": 2089,
+      "threshold": 0.2544315916412639,
+      "recall": 0.9463858305409286,
+      "precision": 0.10119260889594103,
+      "false_positive_rate": 0.4423842394316521,
+      "workload_reduction": 0.5324174903668957,
+      "val_pr_auc": 0.33561436836635394
+    },
+    "hgb": {
+      "pr_auc": 0.9770741054248507,
+      "roc_auc": 0.9986119339515025,
+      "recall_at_1pct_fpr": 0.9885112494016276,
+      "n_test": 41783,
+      "n_attacks_test": 2089,
+      "threshold": 0.9453019455111046,
+      "recall": 0.9540449976065103,
+      "precision": 0.8861716318363717,
+      "false_positive_rate": 0.006449337431349826,
+      "workload_reduction": 0.9461742814063135,
+      "val_pr_auc": 0.9778062780713705
+    },
+    "rule_baseline": {
+      "threshold": 1,
+      "recall": 0.15366203925323121,
+      "precision": 0.024724639913733342,
+      "false_positive_rate": 0.3189902756084043,
+      "workload_reduction": 0.689275542684824
+    }
+  },
+  "per_attack_type_recall": {
+    "bot": {
+      "n": 220,
+      "recall": 0.9272727272727272,
+      "reliable": true
+    },
+    "ddos": {
+      "n": 168,
+      "recall": 0.9940476190476191,
+      "reliable": true
+    },
+    "dos_goldeneye": {
+      "n": 194,
+      "recall": 0.9432989690721649,
+      "reliable": true
+    },
+    "dos_hulk": {
+      "n": 208,
+      "recall": 0.9615384615384616,
+      "reliable": true
+    },
+    "dos_slowhttptest": {
+      "n": 183,
+      "recall": 0.9672131147540983,
+      "reliable": true
+    },
+    "dos_slowloris": {
+      "n": 175,
+      "recall": 0.9942857142857143,
+      "reliable": true
+    },
+    "ftp_patator": {
+      "n": 208,
+      "recall": 0.9903846153846154,
+      "reliable": true
+    },
+    "heartbleed": {
+      "n": 3,
+      "recall": 1.0,
+      "reliable": false
+    },
+    "infiltration": {
+      "n": 8,
+      "recall": 0.5,
+      "reliable": false
+    },
+    "portscan": {
+      "n": 177,
+      "recall": 0.9943502824858758,
+      "reliable": true
+    },
+    "ssh_patator": {
+      "n": 205,
+      "recall": 0.9414634146341463,
+      "reliable": true
+    },
+    "web_attack_brute_force": {
+      "n": 220,
+      "recall": 0.8954545454545455,
+      "reliable": true
+    },
+    "web_attack_sql_injection": {
+      "n": 5,
+      "recall": 0.2,
+      "reliable": false
+    },
+    "web_attack_xss": {
+      "n": 115,
+      "recall": 0.9391304347826087,
+      "reliable": true
+    }
+  },
+  "leave_one_attack_out": {
+    "ddos": {
+      "n": 973,
+      "recall_unseen": 0.4357656731757451,
+      "false_positive_rate": 0.006121832014914093
+    },
+    "portscan": {
+      "n": 973,
+      "recall_unseen": 0.0020554984583761563,
+      "false_positive_rate": 0.005693555701113518
+    },
+    "dos_hulk": {
+      "n": 973,
+      "recall_unseen": 0.18499486125385406,
+      "false_positive_rate": 0.006096639290572883
+    },
+    "ftp_patator": {
+      "n": 973,
+      "recall_unseen": 0.0,
+      "false_positive_rate": 0.006096639290572883
+    },
+    "dos_slowhttptest": {
+      "n": 973,
+      "recall_unseen": 0.27543679342240496,
+      "false_positive_rate": 0.0059202902201844106
+    },
+    "dos_slowloris": {
+      "n": 973,
+      "recall_unseen": 0.7153134635149023,
+      "false_positive_rate": 0.006096639290572883
+    },
+    "dos_goldeneye": {
+      "n": 973,
+      "recall_unseen": 0.37307297019527236,
+      "false_positive_rate": 0.005769133874137149
+    },
+    "bot": {
+      "n": 972,
+      "recall_unseen": 0.0,
+      "false_positive_rate": 0.005139315765606892
+    },
+    "web_attack_brute_force": {
+      "n": 972,
+      "recall_unseen": 0.49794238683127573,
+      "false_positive_rate": 0.004711039451806318
+    },
+    "ssh_patator": {
+      "n": 972,
+      "recall_unseen": 0.0,
+      "false_positive_rate": 0.006272988360961355
+    },
+    "web_attack_xss": {
+      "n": 651,
+      "recall_unseen": 0.7757296466973886,
+      "false_positive_rate": 0.005970675668866832
+    },
+    "infiltration": {
+      "n": 36,
+      "skipped": "fewer than 50 rows"
+    },
+    "web_attack_sql_injection": {
+      "n": 20,
+      "skipped": "fewer than 50 rows"
+    },
+    "heartbleed": {
+      "n": 11,
+      "skipped": "fewer than 50 rows"
+    }
+  }
+}
