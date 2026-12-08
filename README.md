@@ -76,7 +76,7 @@ Results are in [RESULTS.md](RESULTS.md).
 - **Untrusted input:** API rejects unknown or non-finite features, caps batch size (1000).
 - **Model failure:** missed attacks are the costly error, hence recall-first thresholding.
 
-## Known limitations (be upfront about these)
+## Known limitations 
 - Exact duplicates are removed, but a random split can still put near-identical flows from the
   same attack session in both train and test. A time-aware split is a stronger evaluation.
 - A supervised classifier learns the attacks it was shown. The unseen-attack table quantifies
